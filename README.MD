@@ -1,0 +1,1 @@
+mongod --dbpath "D:\app\mongodb-windows-x86_64-8.2.1\data\db"
